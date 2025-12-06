@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: uber
+  mongodb:
+    uri: mongodb://localhost:27017/uber_db
+
+app:
+  jwt:
+    secret: 6c3f023b81125d825ae32c8ed72449327781c6732227e5bb7864c7f929b0ff0b
+    expiration-ms: 3600000
+
+logging:
+  level:
+    org:
+      springframework: INFO
